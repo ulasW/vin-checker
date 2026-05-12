@@ -1,0 +1,13 @@
+App(
+    appid="vin_checker",
+    name="VIN Checker",
+    apptype=FlipperAppType.EXTERNAL,
+    targets=["f7"],
+    entry_point="vin_checker_app",
+    requires=["gui"],
+    stack_size=3 * 1024,
+    fap_version="1.0",
+    fap_description="Offline VIN decode and detailed report",
+    fap_icon="vin_icon.png",
+    fap_category="Tools",
+)
